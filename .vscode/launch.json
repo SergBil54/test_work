@@ -1,0 +1,18 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Cortex Debug (J-Link)",
+      "cwd": "${workspaceFolder}",
+      "executable": "${workspaceFolder}/build/Debug/test.elf",
+      "request": "launch",
+      "type": "cortex-debug",
+      "runToEntryPoint": "main",
+      "servertype": "jlink",
+      "interface": "swd",
+      "device": "STM32F103C8",
+      // "resetType": "hw", 
+      "serverpath": "C:/Program Files/SEGGER/JLink/JLinkGDBServerCL.exe"
+    }
+  ]
+}

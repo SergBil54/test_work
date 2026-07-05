@@ -1,0 +1,12 @@
+{
+    "cortex-debug.variableUseNaturalFormat": false
+} // {
+//     "cmake.cmakePath": "C:/Program Files/CMake/bin/cmake.EXE",
+//     "cmake.configureSettings": {
+//         "CMAKE_MAKE_PROGRAM": "ninja" 
+//     },
+//     // Явно прописываем путь к новому компилятору в переменные окружения для CMake
+//     "cmake.configureEnvironment": {
+//         "PATH": "C:/SysGCC/arm-eabi/bin;${env:PATH}"
+//     }
+// }
